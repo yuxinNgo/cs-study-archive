@@ -1,3 +1,4 @@
 # Study Log — cs-study-archive
 
 - `2025-07-02`: reviewed utility functions and practiced test cases.
+- `2025-08-02`: reviewed utility functions and practiced test cases.
